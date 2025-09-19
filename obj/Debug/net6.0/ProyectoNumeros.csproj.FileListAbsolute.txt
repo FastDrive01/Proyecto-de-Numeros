@@ -1,0 +1,14 @@
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\bin\Debug\net6.0\ProyectoNumeros.exe
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\bin\Debug\net6.0\ProyectoNumeros.deps.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\bin\Debug\net6.0\ProyectoNumeros.runtimeconfig.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\bin\Debug\net6.0\ProyectoNumeros.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\bin\Debug\net6.0\ProyectoNumeros.pdb
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.AssemblyInfoInputs.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.AssemblyInfo.cs
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.csproj.CoreCompileInputs.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\refint\ProyectoNumeros.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.pdb
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.genruntimeconfig.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ref\ProyectoNumeros.dll
