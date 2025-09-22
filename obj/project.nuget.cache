@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "gmotZd8Xs+E=",
+  "dgSpecHash": "nm/Y/SE1ZGw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros\\ProyectoNumeros.csproj",
+  "projectFilePath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros 2\\ProyectoNumeros2.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\DaniD\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
     "C:\\Users\\DaniD\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",

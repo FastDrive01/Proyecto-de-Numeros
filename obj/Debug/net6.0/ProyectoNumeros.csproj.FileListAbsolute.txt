@@ -12,3 +12,4 @@ C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numer
 C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.pdb
 C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.genruntimeconfig.cache
 C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ref\ProyectoNumeros.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros\obj\Debug\net6.0\ProyectoNumeros.sourcelink.json

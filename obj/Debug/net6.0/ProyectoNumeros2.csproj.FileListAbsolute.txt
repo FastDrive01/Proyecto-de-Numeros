@@ -1,0 +1,15 @@
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.AssemblyInfoInputs.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.AssemblyInfo.cs
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.csproj.CoreCompileInputs.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.sourcelink.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\bin\Debug\net6.0\ProyectoNumeros2.exe
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\bin\Debug\net6.0\ProyectoNumeros2.deps.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\bin\Debug\net6.0\ProyectoNumeros2.runtimeconfig.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\bin\Debug\net6.0\ProyectoNumeros2.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\bin\Debug\net6.0\ProyectoNumeros2.pdb
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\refint\ProyectoNumeros2.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.pdb
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ProyectoNumeros2.genruntimeconfig.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Numeros 2\obj\Debug\net6.0\ref\ProyectoNumeros2.dll

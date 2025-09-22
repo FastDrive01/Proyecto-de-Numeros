@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros\\ProyectoNumeros.csproj",
-      "projectName": "ProyectoNumeros",
-      "projectPath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros\\ProyectoNumeros.csproj",
+      "projectUniqueName": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros 2\\ProyectoNumeros2.csproj",
+      "projectName": "ProyectoNumeros2",
+      "projectPath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros 2\\ProyectoNumeros2.csproj",
       "packagesPath": "C:\\Users\\DaniD\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros\\obj\\",
+      "outputPath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programación Orientada a Objetos\\Proyecto Numeros 2\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
